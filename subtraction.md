@@ -6,3 +6,4 @@ Subtraction is an arithmetic operation that represents the operation of removing
 
 1. 10 - 4 = 6
 2. 25 - 9 = 16
+3. 50 - 20 = 30
